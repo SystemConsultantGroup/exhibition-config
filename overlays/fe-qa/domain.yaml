@@ -7,6 +7,9 @@ spec:
   tls:
     - hosts:
         - qa.exhibition.scg.sh
+        - swgp.qa.exhibition.scg.sh
+        - aiswm.qa.exhibition.scg.sh
+        - eeegrd.qa.exhibition.scg.sh
       secretName: gitops-tls
   rules:
     - host: qa.exhibition.scg.sh
