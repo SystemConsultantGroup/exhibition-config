@@ -1,0 +1,21 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: exhibition-fe-ingress
+spec:
+  $patch: replace
+  tls:
+    - hosts:
+        - qa.exhibition.scg.sh
+      secretName: gitops-tls
+  rules:
+    - host: qa.exhibition.scg.sh
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: exhibition-fe-service
+                port:
+                  number: 80
