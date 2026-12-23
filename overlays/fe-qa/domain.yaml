@@ -13,7 +13,7 @@ spec:
       secretName: gitops-tls
   rules:
     - host: qa.exhibition.scg.sh
-      http:
+      http: &feqahttpfield
         paths:
           - path: /
             pathType: Prefix
@@ -22,3 +22,9 @@ spec:
                 name: exhibition-fe-service
                 port:
                   number: 80
+    - host: swgp.qa.exhibition.scg.sh
+      http: *feqahttpfield
+    - host: aiswm.qa.exhibition.scg.sh
+      http: *feqahttpfield
+    - host: eeegrd.qa.exhibition.scg.sh
+      http: *feqahttpfield
