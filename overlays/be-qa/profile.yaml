@@ -1,0 +1,12 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: exhibition-be-deployment
+spec:
+  template:
+    spec:
+      containers:
+      - name: exhibition-be
+        env:
+        - name: SPRING_PROFILES_ACTIVE
+          value: qa
