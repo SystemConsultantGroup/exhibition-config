@@ -2,14 +2,14 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: exhibition-fe-qa
 resources:
-- namespace.yaml
-- ../../base/fe
+  - namespace.yaml
+  - ../../base/fe
 
 patches:
-- path: domain.yaml
-  target:
-    kind: Ingress
-    name: exhibition-fe-ingress
+  - path: domain.yaml
+    target:
+      kind: Ingress
+      name: exhibition-fe-ingress
 images:
-- name: scgskku/exhibition-fe
-  newTag: qa-not-built-yet # cd-qa가 첫 배포 때 바꾼다
+  - name: scgskku/exhibition-fe
+    newTag: qa-a5ef10626c529bc41670f71b46c1ee228267ea4b
