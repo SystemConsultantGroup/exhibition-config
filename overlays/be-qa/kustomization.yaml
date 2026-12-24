@@ -14,4 +14,4 @@ patches:
   - path: profile.yaml
 images:
   - name: scgskku/exhibition-be
-    newTag: qa-not-built-yet
+    newTag: qa-8e653511b01df437882015625c97834f77ff3517
